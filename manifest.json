@@ -1,0 +1,11 @@
+{
+  "version": "9.8.0",
+  "minShellVersion": "9.8.0",
+  "shellDownloadUrl": "",
+  "bundleUrl": "led-stage-ui-9.8.0.zip",
+  "sha256": "3a941e830949080b19afe9b700983344b1ac2e515c6068e2dd408a01084d0e83",
+  "signature": "ICtjRJLomxR71BYp8k9KRLkFbrEEUsVnGNrcyXhxgDPpf43zCX2Y4H1WHewQts4opZIFKdX0o9xPwNLZinu/BA==",
+  "sizeBytes": 128508,
+  "releasedAt": "2026-12-12T18:28:19.100Z",
+  "notes": "LED Stage Pro v9.8.0 UI Bundle (WebGL2 Compositor, WebRTC Mirror, A/B Slot Updater)"
+}
